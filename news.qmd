@@ -26,6 +26,8 @@ navbar: false
 <!-- ![](files/Pu_IU_Indy_Banner.svg){fig-align="left" width="800px"} -->
 
 ### News ###
+- Oct: Jingzhi gave an [AI Research Brown Bag Talk](https://events.iu.edu/event/2360035-ai-research-brown-bag-talk-prof-jingzhi-pu) at IU. 
+- Mar: Jingzhi Pu presented at the **ACS COMP Symposium Celebrating the Life and Work of Martin Karplus** during the Spring 2026 ACS National Meeting.
 
 #### 2024 ####
 - Oct: Jingzhi Pu presented at the [SMART Symposium: AI-Driven Computational Biology and Medicine](https://symposia.smart.org.cn/sym/event/02c7c44a1a4e44039e9dab4b4ccb3ad6/658e23ed-d78d-4b35-9f36-) in Shenzhen China. 
@@ -68,7 +70,6 @@ navbar: false
 
 #### 2020 ####
 - July: Jingzhi Pu presented at the 2020 CHARMM Developers' Meeting hosted by Harvard University and Boston University. 
-
 
 #### 2019 #### 
 - June: Jingzhi Pu presented at the [Santa Fe free energy conference](https://www.freeenergy-santafe.org) titled "Free Energy Calculations Entering the Fourth Decade of Adventure in Chemistry and Biophysics". 
