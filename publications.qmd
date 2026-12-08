@@ -30,7 +30,7 @@ navbar: false
 <ol>
 
 <li value="62"> Gaussian Process Regression and DeepPotential Models for Simulating Solution-Phase and Enzyme Reactions,"
-Thodika A. R. A.; Snyder, R.; Pan, X.; Panda, S. K.; Van, R.; Kim, B.; Li, D.; **Pu, J.**; Nam, K.; Shao, Y., *Methods in Enzymology*  (Machine Learning in Enzymology) **2026**, submitted. 
+Thodika A. R. A.; Snyder, R.; Pan, X.; Panda, S. K.; Van, R.; Kim, B.; Li, D.; **Pu, J.**; Nam, K.; Shao, Y. *Methods in Enzymology*  (Machine Learning in Enzymology) **2026**, submitted. 
 </li>
 
 <li value="61"> 
